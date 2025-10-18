@@ -1,9 +1,9 @@
 @import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 :root {
   --bg-color: #121212;
@@ -15,4 +15,144 @@
   --border-color: #2c2c2c;
   --input-bg: #2c2c2c;
   --shadow-color: rgba(0, 0, 0, 0.3);
+}
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9rem;
+  background-color: var(--bg-color);
+  color: #fff;
+}
+.main-container {
+  max-width: 550px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--container-bg);
+  padding: 3rem;
+  border-radius: 15px;
+}
+.main-container .header {
+  text-align: center;
+}
+.main-container .header i {
+  font-size: 3.5rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+.main-container .header h1 {
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+.main-container .header p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  font-weight: 500;
+  width: 450px;
+  margin: 10px auto;
+}
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 0;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--border-color);
+}
+.input-container .input-group {
+  position: relative;
+  width: 100%;
+  color: var(--text-secondary);
+}
+.input-container .input-group i {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: var(--text-secondary);
+  pointer-events: none; /* Prevent icon from blocking input clicks */
+}
+
+.input-container .input-group input {
+  width: 100%;
+  padding: 12px 16px 12px 44px; /* Left padding adjusted for icon */
+  background: var(--input-bg);
+  border: 1px solid var(--border-color, #ccc); /* Optional border for clarity */
+  outline: none;
+  color: var(--text-primary);
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.3s ease;
+}
+.input-container .input-group input::placeholder {
+  color: var(--text-secondary);
+  font-size: 15px;
+  font-weight: 400;
+}
+.input-container button {
+  border: none;
+  background-color: var(--primary-color);
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+ul {
+  list-style: none;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+ul li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 16px;
+}
+ul li i {
+  color: var(--secondary-color);
+}
+ul li span {
+  color: var(--text-secondary);
+}
+@media (max-width: 768px) {
+  .main-container .header h1 {
+    font-size: 1.8rem;
+  }
+  .main-container .header p {
+    font-size: 1rem;
+    width: 380px;
+  }
+}
+@media (max-width: 640px) {
+  .main-container .header i {
+    font-size: 3rem;
+  }
+  .main-container .header h1 {
+    font-size: 1.5rem;
+  }
+  .main-container .header p {
+    font-size: 0.8rem;
+    width: 250px;
+  }
+  ul li {
+    font-size: 13px;
+  }
+  .input-container .input-group input {
+    padding: 10px 16px 10px 44px; /* Left padding adjusted for icon */
+  }
+  .input-container .input-group input::placeholder {
+    font-size: 15px;
+    font-weight: 400;
+  }
+  .input-container button {
+    padding: 10px;
+    font-size: 15px;
+  }
 }
